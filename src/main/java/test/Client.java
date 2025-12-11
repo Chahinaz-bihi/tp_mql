@@ -9,18 +9,17 @@ import java.util.List;
  */
 public class Client {
 
-    //private static final Logger log=Logger.getLogger(Client.class);
 
-	private String NomClient;
-	private int NumClient;
-	private String PrenomClient;
+	private String nomclient;
+	private int numclient;
+	private String prenomclient;
 	public List<Compte> m_Compte=new ArrayList<Compte>();
 	
 	
 	public Client(String nomClient, int numClient, String prenomClient) {
-		NomClient = nomClient;
-		NumClient = numClient;
-		PrenomClient = prenomClient;
+		nomclient = nomClient;
+		numclient = numClient;
+		prenomclient = prenomClient;
 	}
 	public Client(){
 

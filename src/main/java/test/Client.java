@@ -1,4 +1,4 @@
-package System;
+package test;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -26,9 +26,10 @@ public class Client {
 
 	}
 
-	public void finalize() throws Throwable {
+	//public void finalize() throws Throwable {
 
-	}
+
+	//}
 
 	public void afficherClient(){
 		System.out.println(" nom du client:"+getNomClient());

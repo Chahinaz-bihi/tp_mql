@@ -25,11 +25,6 @@ public class Client {
 
 	}
 
-	//public void finalize() throws Throwable {
-
-
-	//}
-
 	public void afficherClient(){
 		System.out.println(" nom du client:"+getNomClient());
 		System.out.println("le nom du client:"+getNomClient());
